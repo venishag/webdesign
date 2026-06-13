@@ -1,0 +1,289 @@
+@charset "utf-8";
+/* CSS Document */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color:#DEB3FF;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2;
+  color: #555;
+}
+
+nav {
+  background-color:#D49CFF;
+  padding: 12px;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav li a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  padding: 30px;
+}
+
+.welcome h2 {
+  font-size: 1.8em;
+  margin: 15px 0;
+
+  
+}
+
+.welcome p {
+  font-size: 1.2em;
+  color:#6B4AFF;
+}
+
+.image-block {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.image-block img {
+  width: 30%;
+  border-radius: 8px;
+}
+
+.video-block video {
+  width: 80%;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+ a:hover{
+	background-color:#C5C9EE;
+	font-display: block;
+}
+
+
+
+body {
+    font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+
+
+
+body{background-color:#DEB3FF;}
+
+
+#headborder{  
+	font-size:large;
+	border:#DEB3FF solid 20px;
+	text-align:center;
+	background-color:#DEB3FF;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+    background-color: #fafafa;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+header h3 {
+    font-size: 2em;
+    color: #6b4aff;
+    margin-bottom: 10px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #6b4aff;
+    font-weight: bold;
+}
+
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+    transition: box-shadow 0.3s;
+}
+
+.product-item:hover {
+    box-shadow: black;
+}
+
+.product-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-item h4 {
+    font-size: 1.2em;
+    margin: 10px 0;
+    color: #333;
+}
+
+.product-item p {
+    font-size: 1em;
+    color: #666;
+}
+
+.product-item button {
+    padding: 10px 20px;
+    background-color: #6b4aff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.product-item button:hover {
+    background-color: #5a3dcc;
+}
+
+
+
+header h1 {
+  margin: 0;
+  font-size: 0.5cm;
+  color: #5A4FCF;
+}
+
+header p {
+  font-size: 0.5cm;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2px;
+  max-width: 1000px;
+  margin: auto;
+  gap: 2em;
+}
+
+.contact-info {
+  flex:1;
+  padding: 1.5px;
+  background-color: #EAE8FF;
+  border-radius: 8px;
+  
+}
+
+.contact-info h2 {
+  color: #5A4FCF;
+  margin-bottom: 0.5px;
+}
+
+.contact-info p {
+  font-size: 1.0em;
+  line-height: 1.5cm;
+}
+
+.contact-form {
+  flex:auto;
+  padding: 0.5cm;
+  background-color: #fff;
+  border-radius: 8px;
+  
+  
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 5px;
+  font-weight: bold;
+  color: #5A4FCF;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.5cm;
+  margin-top: 0.5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1cm;
+}
+
+button {
+  margin-top: 9.5px;
+  padding: 0.5cm;
+  background-color: #5A4FCF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.5cm;
+  
+}
+
+button:hover {
+  background-color: #4B42B2;
+}
+
+
+
+
+
